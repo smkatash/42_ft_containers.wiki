@@ -1,4 +1,4 @@
-_Vectors are dynamically sized arrays_
+_Vectors are dynamically sized arrays._
 _Always prefer vectors over raw arrays_
 
 Declaration:
@@ -15,6 +15,7 @@ To declare an int “array” of size n, with element initialized to 10:
 `Vector <int> (n,10)`
 
 - Unlike arrays, vectors are aware of their size.
+
 `Vector <int> v1{1,4,2,8}`
 
 `Cout << v1.size(); // 4`
