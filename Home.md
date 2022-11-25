@@ -1,6 +1,6 @@
 Welcome to the 42_ft_containers wiki!
 
-Information gathered in internet.
+Relevant information gathered in internet to understand the basics of STL and complete the project 42 ft_containers.
 
 
 
