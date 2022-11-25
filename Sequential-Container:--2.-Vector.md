@@ -21,7 +21,9 @@ Push_back is used to append an element at the end in a vector.
 
 How to traverse through a vector?
 **1. Using indices**
+
 **2. Using iterator **
+
 **3. Using ranged-based loop**
 
 Vector has it’s own public member functions to utilize it.
