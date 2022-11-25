@@ -27,7 +27,7 @@ How to traverse through a vector?
 
 **1. Using indices**
 
-**2. Using iterator **
+**2. Using iterator**
 
 **3. Using ranged-based loop**
 
