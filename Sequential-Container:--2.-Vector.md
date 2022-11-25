@@ -2,11 +2,11 @@ _Vectors are dynamically sized arrays._
 _Always prefer vectors over raw arrays_
 
 **Container properties**
-1. Sequence
+1. Sequence: 
 Elements in sequence containers are ordered in a strict linear sequence. Individual elements are accessed by their position in this sequence.
-2. Dynamic array
+2. Dynamic array: 
 Allows direct access to any element in the sequence, even through pointer arithmetics, and provides relatively fast addition/removal of elements at the end of the sequence.
-3. Allocator-aware
+3. Allocator-aware: 
 The container uses an allocator object to dynamically handle its storage needs.
 
 
