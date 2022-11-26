@@ -1,3 +1,5 @@
+# 1. Array
+
 Declaration:
 `array<datatype, size> arrayName;`
 
